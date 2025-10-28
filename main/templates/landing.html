@@ -11,16 +11,19 @@
   
   <header class="bg-blue-600 text-white shadow-lg">
     <div class="container mx-auto flex justify-between items-center py-4 px-6">
-      <h1 class="text-2xl font-bold">ARCS</h1>
+      <h1 class="text-2xl font-bold">ARCS </h1>
       <nav class="space-x-6">
-        <a href="#" class="hover:text-blue-200 transition">Home</a>
+        <a href="Home" class="hover:text-blue-200 transition">Home</a>
         <a href="#" class="hover:text-blue-200 transition">About</a>
         <a href="#" class="hover:text-blue-200 transition">Services</a>
         <a href="#" class="hover:text-blue-200 transition">Contact</a>
       </nav>
-      <button class="bg-white text-blue-600 font-semibold px-4 py-2 rounded-lg hover:bg-blue-100 transition">
-        Get Started
-      </button>
+      <a href="{% url 'welcome_page' %}" target="_blank">
+         <button class="bg-white text-blue-600 font-semibold px-4 py-2 rounded-lg hover:bg-blue-100 transition">
+          Get Started
+        </button>
+      </a>
+     
     </div>
   </header>
 
