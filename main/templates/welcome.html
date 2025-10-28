@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-50 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white p-10 rounded-xl shadow-lg text-center">
+        <h1 class="text-4xl font-bold text-bla  ck-700 mb-8">Welcome to ARCS</h1>
+
+        <div class="flex flex-col md:flex-row gap-4 justify-center">
+             <a href="{% url 'login_page' %}" target="_blank">
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-medium">
+                Informant
+                </button>
+            </a>
+            <a href="{% url 'login_page' %}" target="_blank">
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-medium">
+                Administrator
+                </button>
+            </a>
+            <a href="#" target="_blank">
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-medium">
+                Offices
+                </button>
+            </a>
+        </div>
+
+
+    </div>
+
+    
+    
+</body>
+</html>
